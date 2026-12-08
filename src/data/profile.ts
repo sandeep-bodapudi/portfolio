@@ -6,7 +6,7 @@ export const profile = {
   label: 'Freelance software developer · Hyderabad',
   headline: ['I build the', 'software your', 'business'],
   headlineAccent: 'runs on.',
-  lead: 'CRMs, billing, stock and customer portals for Indian businesses. Built around how your team already works.',
+  lead: 'CRMs, online stores, websites and customer portals for Indian businesses. Built around how your team already works.',
   phoneDisplay: '70751 96267',
   whatsapp: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappText)}`,
   email: 'sandeepkumarbodapudi@gmail.com',
@@ -22,8 +22,8 @@ export const profile = {
 export const stats = [
   { value: '11 lakh+', label: 'leads managed in one CRM' },
   { value: '20', label: 'staff use it every working day' },
-  { value: '10+', label: 'business apps built for clients' },
-  { value: 'GST', label: 'billing, stock and accounts built in' },
+  { value: '6', label: 'client systems and sites built' },
+  { value: 'Live', label: 'in daily use, not demos' },
 ];
 
 export const leadFlow = [
@@ -40,8 +40,8 @@ export const services = [
     text: 'Every lead, call, visit and booking in one place, so nothing is lost and the owner sees the whole pipeline.',
   },
   {
-    title: 'Billing, stock and accounts',
-    text: 'GST invoices, cash bills, stock levels and customer dues, with numbers the accountant can trust.',
+    title: 'Websites and online stores',
+    text: 'A fast public website or store with product pages, checkout and an admin dashboard you can run yourself.',
   },
   {
     title: 'Staff and attendance',
